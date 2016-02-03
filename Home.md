@@ -1,5 +1,5 @@
-- repository/  
-  -- src/  
+* repository/  
+  ** src/  
     --- project1Name.configuration/  
       ---- public/  
         ----- applicationXName.json  
