@@ -1,11 +1,11 @@
 ```
 - repository/  
   |- src/  
-    |- project2Name.configuration/  
+    |- project1Name.configuration/  
       |- public/  
-        |- applicationAName.json  
-        |- applicationBName.json  
-        |- applicationCName.json  
+        |- applicationXName.json  
+        |- applicationYName.json  
+        |- applicationZName.json  
     |- project2Name.configuration/  
       |- public/  
         |- applicationAName.json  
